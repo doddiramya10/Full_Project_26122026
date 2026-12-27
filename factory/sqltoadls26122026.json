@@ -1,0 +1,16 @@
+{
+	"name": "sqltoadls26122026",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "8380ad76-7cc0-4ca7-8ed9-2f82a2917139",
+		"tenantId": "fd27b843-598d-4afb-ab9d-0d3e8719737a"
+	}
+}
