@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "sqltoadls26122026"
+		},
+		"ls_adls_dest_accountKey": {
+			"value": ""
+		},
+		"ls_sql_source_password": {
+			"value": ""
+		},
+		"ls_adls_dest_properties_typeProperties_url": {
+			"value": "https://adlsdestination26.dfs.core.windows.net/"
+		},
+		"ls_http_customers_properties_typeProperties_url": {
+			"value": "https://raw.githubusercontent.com/"
+		},
+		"ls_sql_source_properties_typeProperties_server": {
+			"value": "ramya-sql.database.windows.net"
+		},
+		"ls_sql_source_properties_typeProperties_database": {
+			"value": "ramya-db"
+		},
+		"ls_sql_source_properties_typeProperties_userName": {
+			"value": "test01"
+		}
+	}
+}
